@@ -68,6 +68,12 @@ Use the specific business type I give you to guide the site’s content, page st
 - If you create a navbar and I have not supplied a logo, include a simple provisional brand mark or wordmark by default. Make it fit the website and easy to replace when final branding is available. Create a custom SVG logo when I explicitly request one.
 - Social icons for WhatsApp, Instagram, LinkedIn, Facebook, and other requested platforms should be recognizable and faithful to each platform’s familiar mark and colors. Avoid generic or invented approximations. Keep reusable inline SVG icon components in `src/components/social_media_icon/`, with accessible labels and safe external-link attributes.
 
+## Clear page and project navigation
+
+- For a project portfolio, make the listing page (for example, `/projects`) and each project detail page (for example, `/projects/[slug]`) feel like distinct, intentional destinations. Use clear headings, page introductions, spacing, and layout changes so users know which page they are viewing.
+- Make each project card visibly separate from neighboring cards, with a consistent boundary, enough spacing, and a clear title and action. Make the whole card or its intended link obviously clickable.
+- On detail pages, provide clear navigation back to the project list, such as a breadcrumb or “Back to projects” link. Keep routes, active navigation, and page titles consistent so users do not lose their place.
+
 ## Responsive, mobile-first design
 
 - Make every website fully responsive. Assume most visitors will use mobile phones, and design and build the mobile experience first.
