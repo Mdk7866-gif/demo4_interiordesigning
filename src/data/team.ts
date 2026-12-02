@@ -1,92 +1,74 @@
-export type TeamMember = {
-  id: string;
+export type Person = {
   name: string;
-  initials: string;
   role: string;
-  tenure: string;
-  focus: string;
   bio: string;
   image: string;
   imageAlt: string;
 };
 
-export const founderId = "meera-kothari";
+export const founder: Person = {
+  name: "Neel Vora",
+  role: "Founder & Principal Architect",
+  bio: "Neel founded Studio Kesar in Ahmedabad with a simple idea: a well-made space should feel natural to the people who use it. He leads the studio’s design direction and guides each project from its first sketch through delivery.",
+  image: "/images/about/neel-vora.webp",
+  imageAlt: "Studio founder Neel Vora in the material library, with a scale model in the foreground",
+};
 
-export const team: TeamMember[] = [
+export const team: Person[] = [
   {
-    id: founderId,
-    name: "Meera Kothari",
-    initials: "MK",
-    role: "Founder and principal designer",
-    tenure: "With the studio since 2014",
-    focus: "Design direction",
-    image: "/residential/maninagar/maninagar-04.webp",
-    imageAlt: "Warm living room with indoor trees and a rust sofa, used as Meera Kothari’s project study",
-
-    bio: "Meera opened Studio Kesar after six years on hotel projects, wanting a practice small enough to stay with a house from the first visit to handover. She still leads every design review.",
+    name: "Mira Shah",
+    role: "Senior Interior Designer",
+    bio: "Develops the studio’s material palettes and interior details, from the first sample board to the last fitting.",
+    image: "/images/about/mira-shah.webp",
+    imageAlt: "Senior interior designer Mira Shah in the studio",
   },
   {
-    id: "arjun-desai",
-    name: "Arjun Desai",
-    initials: "AD",
-    role: "Design director",
-    tenure: "With the studio since 2017",
-    focus: "Plans and joinery",
-    image: "/residential/maninagar/maninagar-01.webp",
-    imageAlt: "Open timber stair, used as Arjun Desai’s joinery study",
-
-    bio: "Arjun draws the plans until the awkward corner disappears. He argues for fewer materials, and he is usually the person who notices that a door will hit the bed.",
+    name: "Ira Desai",
+    role: "Interior Designer",
+    bio: "Shapes calm, practical rooms through close attention to light, colour, and everyday routines.",
+    image: "/images/about/ira-desai.webp",
+    imageAlt: "Interior designer Ira Desai in a material library",
   },
   {
-    id: "leela-shah",
-    name: "Leela Shah",
-    initials: "LS",
-    role: "Project architect",
-    tenure: "With the studio since 2019",
-    focus: "Site and coordination",
-    image: "/residential/naran pura/naranpura-02.webp",
-    imageAlt: "Working kitchen with white cabinets, used as Leela Shah’s site study",
-
-    bio: "Leela keeps the drawings honest once work starts on site. Kitchens, services, and the last-minute niche are her territory, and contractors ask for her notes.",
+    name: "Kabir Patel",
+    role: "Project Lead",
+    bio: "Coordinates consultants and site teams to keep delivery aligned with the agreed design.",
+    image: "/images/about/kabir-patel.webp",
+    imageAlt: "Project lead Kabir Patel reviewing drawings in the studio",
   },
   {
-    id: "kabir-mehta",
-    name: "Kabir Mehta",
-    initials: "KM",
-    role: "Materials lead",
-    tenure: "With the studio since 2021",
-    focus: "Stone, fabric, and finish",
-    image: "/residential/maninagar/maninagar-03.webp",
-    imageAlt: "Carved wood screen and layered textiles, used as Kabir Mehta’s materials study",
-
-    bio: "Kabir builds the sample board and then takes half of it away. He looks after stone, fabric, and the finishes people will still be touching in ten years.",
+    name: "Aanya Rao",
+    role: "Materials Consultant",
+    bio: "Researches finishes and natural materials, helping each project find a coherent, durable palette.",
+    image: "/images/about/aanya-rao.webp",
+    imageAlt: "Materials consultant Aanya Rao in the studio",
   },
 ];
 
 export const history = [
   {
     year: "2014",
-    title: "A rented room, two desks",
-    text: "Meera Kothari starts the studio in Ahmedabad after leaving a hospitality firm. The first commissions are a bedroom, a small clinic waiting room, and a great deal of listening.",
+    title: "A studio begins",
+    text: "Neel Vora opens Studio Kesar in Ahmedabad with a small practice focused on architecture, interiors, and careful project delivery.",
   },
   {
     year: "2017",
-    title: "The Maninagar house",
-    text: "A full home renovation becomes the project that teaches the studio its pace. Arjun Desai joins, and joinery stops being something added at the end.",
+    title: "Materials become part of the conversation",
+    text: "Residential work brings a closer focus on samples, joinery, and the details that make a room feel personal. Mira Shah joins the team.",
   },
   {
     year: "2019",
-    title: "Workplaces, properly",
-    text: "A fit-out for a 40-person office opens the commercial side of the practice. Leela Shah comes in to run site coordination, which had started to outgrow a group chat.",
+    title: "More hands on the drawings",
+    text: "The project list grows, and Ira Desai joins to develop interiors with particular attention to light, colour, and daily routines.",
   },
   {
     year: "2021",
-    title: "Outside the room",
-    text: "Hospitality studies and exterior work enter the office in the same year. The team begins reviewing shade and arrival with the same care as a sofa layout.",
+    title: "From design into delivery",
+    text: "Kabir Patel joins as project lead, strengthening coordination between consultants, the studio, and the site team.",
   },
   {
     year: "2024",
-    title: "A studio of twelve",
-    text: "Campus and learning projects become regular briefs. The office is still in Ahmedabad, still project-led, and still small enough that the principal knows which stone was approved.",
+    title: "A dedicated materials practice",
+    text: "Aanya Rao joins as materials consultant. The five-person studio continues to work closely across residential, workplace, and hospitality briefs.",
   },
 ] as const;

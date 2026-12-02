@@ -52,7 +52,7 @@ export default function HomePage() {
         {[
           ["2014", "Studio opened in Ahmedabad"],
           [String(projects.length), "Projects in this presentation"],
-          ["4", "People leading the work"],
+          ["5", "People in the studio"],
         ].map(([value, label]) => (
           <div key={label} className="rise-on-view rounded-[1.3rem] border border-line bg-foam px-5 py-5">
             <p className="display text-4xl">{value}</p>

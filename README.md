@@ -7,7 +7,7 @@ A presentation website for **Studio Kesar**, a fictional Ahmedabad interior stud
 - `/` — studio introduction, selected work, services, and process
 - `/project` — filterable project index
 - `/project/[slug]` — project story, facts, and image gallery
-- `/about` — company history and four sample team profiles
+- `/about` — company history, founder profile, and four team profiles
 - `/services` — residential, commercial, institutional, hospitality, and exterior scopes
 - `/testimonial` — short holding page, ready for a later layout
 
@@ -18,7 +18,7 @@ A presentation website for **Studio Kesar**, a fictional Ahmedabad interior stud
 - Shared navbar, footer, and floating WhatsApp and call buttons. The default number is **8511274216**.
 - Project cards link to detail pages. The gallery opens a keyboard-accessible lightbox.
 - Social links and the map pin are labeled placeholders in `src/data/site.ts`. Replace them before a real launch.
-- Team cards use project photographs as stand-ins. AI portrait generation was not available in the build session.
+- About-page portraits and the studio image are local WebP assets in `public/images/about/`, reused from the companion demo project. Names and profiles are sample content.
 
 ## Assets
 
@@ -32,6 +32,7 @@ Raster images are optimized WebP files under `public/`:
 - `public/institutional/` — 14 images
 - `public/hospitality/` — 12 images
 - `public/exterior-designer/` — 21 images
+- `public/images/about/` — founder, four team portraits, and a studio photograph
 
 Two institutional files, `institutional-04.webp` and `institutional-14.webp`, are too small to display well and are not used on the pages. Verify image usage rights before publishing.
 
