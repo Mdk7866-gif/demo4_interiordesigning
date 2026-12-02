@@ -4,7 +4,7 @@ import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Projects",
-  description: "Homes, workplaces, campuses, hospitality studies, and exterior design by Studio Kesar.",
+  description: "Homes, workplaces, campuses, hospitality studies, and exterior design by Form & Living.",
 };
 
 export default function ProjectsPage() {

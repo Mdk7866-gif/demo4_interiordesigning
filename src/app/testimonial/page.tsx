@@ -4,7 +4,7 @@ import { testimonials } from "@/data/testimonials";
 
 export const metadata: Metadata = {
   title: "Testimonials",
-  description: "Client story stills from Studio Kesar. Select a card to preview the demo video message.",
+  description: "Client story stills from Form & Living. Select a card to preview the demo video message.",
 };
 
 export default function TestimonialPage() {

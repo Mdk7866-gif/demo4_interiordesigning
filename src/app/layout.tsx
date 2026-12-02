@@ -19,11 +19,11 @@ const fraunces = Fraunces({
 
 export const metadata: Metadata = {
   title: {
-    default: "Studio Kesar — Interior design in Ahmedabad",
-    template: "%s · Studio Kesar",
+    default: "Form & Living — Interior design in Ahmedabad",
+    template: "%s · Form & Living",
   },
   description:
-    "Studio Kesar is an Ahmedabad interior studio for homes, workplaces, campuses, hospitality, and exterior design.",
+    "Form & Living is an Ahmedabad interior design studio for homes, workplaces, campuses, hospitality, and exterior design.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

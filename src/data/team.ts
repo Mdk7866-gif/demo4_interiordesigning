@@ -9,7 +9,7 @@ export type Person = {
 export const founder: Person = {
   name: "Neel Vora",
   role: "Founder & Principal Architect",
-  bio: "Neel founded Studio Kesar in Ahmedabad with a simple idea: a well-made space should feel natural to the people who use it. He leads the studio’s design direction and guides each project from its first sketch through delivery.",
+  bio: "Neel founded Form & Living in Ahmedabad with a simple idea: a well-made space should feel natural to the people who use it. He leads the studio’s design direction and guides each project from its first sketch through delivery.",
   image: "/images/about/neel-vora.webp",
   imageAlt: "Studio founder Neel Vora in the material library, with a scale model in the foreground",
 };
@@ -49,7 +49,7 @@ export const history = [
   {
     year: "2014",
     title: "A studio begins",
-    text: "Neel Vora opens Studio Kesar in Ahmedabad with a small practice focused on architecture, interiors, and careful project delivery.",
+    text: "Neel Vora opens Form & Living in Ahmedabad with a small practice focused on architecture, interiors, and careful project delivery.",
   },
   {
     year: "2017",

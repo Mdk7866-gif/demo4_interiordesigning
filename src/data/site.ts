@@ -1,13 +1,13 @@
 export const studio = {
-  name: "Studio Kesar",
-  shortName: "Kesar",
+  name: "Form & Living",
+  shortName: "Form & Living",
   location: "Ahmedabad, India",
   founded: "2014",
   phoneDisplay: "+91 85112 74216",
   phoneTel: "+918511274216",
-  email: "hello@studiokesar.example",
+  email: "hello@formandliving.example",
   whatsappUrl: `https://wa.me/918511274216?text=${encodeURIComponent(
-    "Hello Studio Kesar, I would like to talk about an interior design project.",
+    "Hello Form & Living, I would like to talk about an interior design project.",
   )}`,
   addressNote: "Ahmedabad studio — address placeholder",
   mapUrl: "https://maps.google.com/?q=Ahmedabad",

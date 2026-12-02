@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MediaImage } from "@/components/MediaImage";
-import { studio } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Residential, commercial, institutional, hospitality, and exterior design services from Studio Kesar.",
+  description: "Residential, commercial, institutional, hospitality, and exterior design services from Form & Living.",
 };
 
 const services = [
@@ -108,19 +107,6 @@ export default function ServicesPage() {
             </li>
           ))}
         </ol>
-      </section>
-
-      <section id="contact" className="mt-8 scroll-mt-24 rounded-[1.6rem] bg-ink p-6 text-foam sm:p-8">
-        <div className="grid gap-5 sm:grid-cols-[1fr_auto] sm:items-center">
-          <div>
-            <p className="eyebrow text-[#e7a08f]">Start a conversation</p>
-            <h2 className="display mt-2 text-3xl sm:text-4xl">A first call can stay simple.</h2>
-            <p className="mt-2 text-sm text-white/70">Studio line: {studio.phoneDisplay}. Use the floating call or WhatsApp buttons when you’re ready to reach out.</p>
-          </div>
-          <Link href="/about" className="rounded-full bg-foam px-5 py-3 text-center text-sm text-ink">
-            Meet the studio
-          </Link>
-        </div>
       </section>
     </div>
   );

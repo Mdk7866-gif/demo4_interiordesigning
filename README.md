@@ -1,6 +1,6 @@
-# demo4_interiordesigning
+# Form & Living
 
-A presentation website for **Studio Kesar**, a fictional Ahmedabad interior studio. Names, history, project notes, and the team are sample content for client demos. The portfolio images were collected from Scarlet Interior Design and saved locally.
+A presentation website for **Form & Living**, a fictional Ahmedabad interior design brand. Names, history, project notes, and team profiles are sample content for client demos. The portfolio images were collected from Scarlet Interior Design and saved locally; verify usage rights before publishing.
 
 ## Pages
 
@@ -9,7 +9,7 @@ A presentation website for **Studio Kesar**, a fictional Ahmedabad interior stud
 - `/project/[slug]` — project story, facts, and image gallery
 - `/about` — founder profile, company history, and four compact team cards
 - `/services` — residential, commercial, institutional, hospitality, and exterior scopes
-- `/testimonial` — short holding page, ready for a later layout
+- `/testimonial` — interactive gallery of story stills with a demo unavailable-video dialog
 
 `/projects` redirects to `/project`. `/testimonials` redirects to `/testimonial`.
 
@@ -20,6 +20,7 @@ A presentation website for **Studio Kesar**, a fictional Ahmedabad interior stud
 - Social links and the map pin are labeled placeholders in `src/data/site.ts`. Replace them before a real launch.
 - Founder and team portraits are local WebP assets in `public/images/about/`, reused from the companion demo project.
 - `/testimonial` uses ten local story images with play-button overlays and an unavailable-demo-video dialog.
+- The site brand is **Form & Living**; founder, team, history, and project notes remain clearly marked sample content.
 
 ## Assets
 

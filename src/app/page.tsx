@@ -28,10 +28,10 @@ export default function HomePage() {
             Spaces with a quiet pulse.
           </h1>
           <p className="mt-5 max-w-md text-base leading-7 text-muted sm:text-lg">
-            Studio Kesar designs homes, workplaces, campuses, and hospitality rooms that feel composed on the first visit and easy after the hundredth.
+            Form & Living designs homes, workplaces, campuses, and hospitality rooms that feel composed on the first visit and easy after the hundredth.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-            <Link href="/project" className="rounded-full bg-ink px-5 py-3 text-center text-sm text-foam">
+            <Link href="/project" className="rounded-full bg-clay px-5 py-3 text-center text-sm text-white transition-colors hover:bg-clay-deep">
               View the projects
             </Link>
             <a href={studio.whatsappUrl} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line bg-foam px-5 py-3 text-center text-sm">

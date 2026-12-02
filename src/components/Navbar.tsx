@@ -46,12 +46,6 @@ export function Navbar() {
               {item.label}
             </Link>
           ))}
-          <Link
-            href="/services#contact"
-            className="ml-2 rounded-full bg-clay px-4 py-2 text-sm text-white transition hover:bg-clay-deep"
-          >
-            Start a project
-          </Link>
         </nav>
         <button
           type="button"
@@ -90,13 +84,6 @@ export function Navbar() {
               </li>
             ))}
           </ul>
-          <Link
-            href="/services#contact"
-            onClick={() => setOpenPath(null)}
-            className="mt-3 block rounded-2xl bg-clay px-4 py-3 text-center text-white"
-          >
-            Start a project
-          </Link>
         </nav>
       ) : null}
     </header>

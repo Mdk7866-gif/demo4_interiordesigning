@@ -2,7 +2,7 @@ export function InstagramIcon() {
   return (
     <svg className="h-6 w-6" viewBox="0 0 24 24" aria-hidden="true">
       <defs>
-        <radialGradient id="kesar-instagram" cx="30%" cy="107%" r="150%">
+        <radialGradient id="form-living-instagram" cx="30%" cy="107%" r="150%">
           <stop offset="0%" stopColor="#feda75" />
           <stop offset="30%" stopColor="#fa7e1e" />
           <stop offset="55%" stopColor="#d62976" />
@@ -10,7 +10,7 @@ export function InstagramIcon() {
           <stop offset="100%" stopColor="#4f5bd5" />
         </radialGradient>
       </defs>
-      <rect width="24" height="24" rx="6" fill="url(#kesar-instagram)" />
+      <rect width="24" height="24" rx="6" fill="url(#form-living-instagram)" />
       <rect x="6.2" y="6.2" width="11.6" height="11.6" rx="3.4" fill="none" stroke="#fff" strokeWidth="1.7" />
       <circle cx="12" cy="12" r="2.7" fill="none" stroke="#fff" strokeWidth="1.7" />
       <circle cx="16.35" cy="7.7" r="0.95" fill="#fff" />

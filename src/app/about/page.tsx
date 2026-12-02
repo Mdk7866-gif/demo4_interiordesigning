@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { MediaImage } from "@/components/MediaImage";
 import { founder, history, team } from "@/data/team";
 import { studio } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Meet the founder and team behind Studio Kesar, an Ahmedabad interior design studio.",
+  description: "Meet the founder and team behind Form & Living, an Ahmedabad interior design studio.",
 };
 
 export default function AboutPage() {
@@ -14,7 +13,7 @@ export default function AboutPage() {
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
       <section className="grid gap-7 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
         <div className="rise py-4">
-          <p className="eyebrow">About Studio Kesar · Ahmedabad</p>
+          <p className="eyebrow">About Form & Living · Ahmedabad</p>
           <h1 className="display mt-4 max-w-2xl text-5xl leading-[0.94] sm:text-7xl">
             A practice shaped around the people who use the space.
           </h1>
@@ -118,22 +117,6 @@ export default function AboutPage() {
           ))}
         </div>
         <p className="mt-4 text-xs text-muted">Names and portraits are fictional sample content for this demo website.</p>
-      </section>
-
-      <section className="mt-16 grid gap-5 rounded-[1.6rem] border border-line bg-sand/70 p-6 sm:mt-20 sm:grid-cols-[1fr_auto] sm:items-center sm:p-8">
-        <div>
-          <p className="eyebrow">Have a space in mind?</p>
-          <h2 className="display mt-2 text-4xl">Let’s start with a conversation.</h2>
-          <p className="mt-2 max-w-xl text-sm leading-6 text-muted">Bring a floor plan, a set of questions, or just the feeling that something could work better.</p>
-        </div>
-        <div className="flex flex-col gap-3 sm:min-w-48">
-          <Link href="/services#contact" className="rounded-full bg-clay px-5 py-3 text-center text-sm text-white">
-            Explore next steps
-          </Link>
-          <Link href="/services" className="rounded-full border border-line bg-foam px-5 py-3 text-center text-sm">
-            Explore services
-          </Link>
-        </div>
       </section>
     </div>
   );
