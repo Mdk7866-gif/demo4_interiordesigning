@@ -1,10 +1,28 @@
 # demo4_interiordesigning
 
-A Next.js starter for a future interior-design website. This task collected and optimized portfolio images from Scarlet Interior Design; no pages or UI have been built yet.
+A presentation website for **Studio Kesar**, a fictional Ahmedabad interior studio. Names, history, project notes, and the team are sample content for client demos. The portfolio images were collected from Scarlet Interior Design and saved locally.
 
-## Collected image assets
+## Pages
 
-All collected raster images are local WebP files in `public/`, resized to a maximum 1800 px edge and compressed for web use.
+- `/` — studio introduction, selected work, services, and process
+- `/project` — filterable project index
+- `/project/[slug]` — project story, facts, and image gallery
+- `/about` — company history and four sample team profiles
+- `/services` — residential, commercial, institutional, hospitality, and exterior scopes
+- `/testimonial` — short holding page, ready for a later layout
+
+`/projects` redirects to `/project`. `/testimonials` redirects to `/testimonial`.
+
+## Site behaviour
+
+- Shared navbar, footer, and floating WhatsApp and call buttons. The default number is **8511274216**.
+- Project cards link to detail pages. The gallery opens a keyboard-accessible lightbox.
+- Social links and the map pin are labeled placeholders in `src/data/site.ts`. Replace them before a real launch.
+- Team cards use project photographs as stand-ins. AI portrait generation was not available in the build session.
+
+## Assets
+
+Raster images are optimized WebP files under `public/`:
 
 - `public/residential/akhbarnagar/` — 7 images
 - `public/residential/maninagar/` — 6 images
@@ -15,13 +33,17 @@ All collected raster images are local WebP files in `public/`, resized to a maxi
 - `public/hospitality/` — 12 images
 - `public/exterior-designer/` — 21 images
 
-Sources: [Residential](https://scarletinteriordesign.com/residential), [Commercial](https://scarletinteriordesign.com/commercial), [Institutional](https://scarletinteriordesign.com/institutional), [Hospitality](https://scarletinteriordesign.com/hospitality), and [Exterior Designer](https://scarletinteriordesign.com/exterior-designer). Verify image usage rights before publishing or deploying the website.
+Two institutional files, `institutional-04.webp` and `institutional-14.webp`, are too small to display well and are not used on the pages. Verify image usage rights before publishing.
 
-## Stack and structure
+## Structure
 
-- Next.js App Router, TypeScript, Tailwind CSS, and ESLint.
-- `src/app/` contains routes and shared layout; reusable components belong in `src/components/`.
-- `somecontextaboutnextjs.md` contains the standing website-project preferences.
+- `src/app/` — routes, shared layout, and global styles
+- `src/components/` — navigation, footer, project cards, gallery, and social icons
+- `src/components/social_media_icon/` — Instagram, Facebook, and LinkedIn icons
+- `src/data/site.ts` — phone, WhatsApp message, navigation, and placeholder links
+- `src/data/projects.ts` — project copy and local image paths
+- `src/data/team.ts` — sample history and team profiles
+- `somecontextaboutnextjs.md` — standing website preferences
 
 ## Local development
 
@@ -30,4 +52,4 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). Use `npm run lint` and `npm run build` to check the project.
+Open [http://localhost:3000](http://localhost:3000). Check the project with `npm run lint` and `npm run build`.
