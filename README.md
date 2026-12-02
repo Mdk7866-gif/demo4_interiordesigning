@@ -20,6 +20,7 @@ A presentation website for **Form & Living**, a fictional Ahmedabad interior des
 ## Site behaviour
 
 - Shared navbar, footer, and floating WhatsApp and call buttons. The default number is **8511274216**.
+- The homepage hero is the Akhbarnagar living room with no caption overlay, so the photograph stays clean. It still links to the project page.
 - Project cards link to detail pages. The gallery opens a keyboard-accessible lightbox.
 - Social links and the map pin are labeled placeholders in `src/data/site.ts`. Replace them before a real launch.
 - Founder and team portraits are local WebP assets in `public/images/about/`, reused from the companion demo project.

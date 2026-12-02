@@ -39,12 +39,8 @@ export default function HomePage() {
             </a>
           </div>
         </div>
-        <Link href={`/project/${hero.slug}`} className="hero-drift group relative block min-h-[68vw] overflow-hidden rounded-[1.8rem] border border-line sm:min-h-[34rem]">
+        <Link href={`/project/${hero.slug}`} aria-label={hero.title} className="hero-drift group relative block min-h-[68vw] overflow-hidden rounded-[1.8rem] border border-line sm:min-h-[34rem]">
           <MediaImage src={hero.images[0].src} alt={hero.images[0].alt} fill priority sizes="(min-width: 1024px) 54vw, 100vw" />
-          <span className="absolute right-4 bottom-4 left-4 rounded-2xl bg-foam/92 p-4 backdrop-blur-sm">
-            <span className="text-[0.7rem] font-semibold tracking-[0.14em] text-clay-deep uppercase">{hero.categoryLabel}</span>
-            <span className="display mt-1 block text-3xl leading-none">{hero.title}</span>
-          </span>
         </Link>
       </section>
 
