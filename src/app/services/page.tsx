@@ -110,14 +110,18 @@ export default function ServicesPage() {
         </ol>
       </section>
 
-      <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-        <a href={`tel:${studio.phoneTel}`} className="rounded-full bg-ink px-5 py-3 text-center text-sm text-foam">
-          Call {studio.phoneDisplay}
-        </a>
-        <a href={studio.whatsappUrl} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line bg-foam px-5 py-3 text-center text-sm">
-          Send the brief on WhatsApp
-        </a>
-      </div>
+      <section id="contact" className="mt-8 scroll-mt-24 rounded-[1.6rem] bg-ink p-6 text-foam sm:p-8">
+        <div className="grid gap-5 sm:grid-cols-[1fr_auto] sm:items-center">
+          <div>
+            <p className="eyebrow text-[#e7a08f]">Start a conversation</p>
+            <h2 className="display mt-2 text-3xl sm:text-4xl">A first call can stay simple.</h2>
+            <p className="mt-2 text-sm text-white/70">Studio line: {studio.phoneDisplay}. Use the floating call or WhatsApp buttons when you’re ready to reach out.</p>
+          </div>
+          <Link href="/about" className="rounded-full bg-foam px-5 py-3 text-center text-sm text-ink">
+            Meet the studio
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }

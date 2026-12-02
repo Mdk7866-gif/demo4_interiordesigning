@@ -46,35 +46,34 @@ export function Navbar() {
               {item.label}
             </Link>
           ))}
-          <a
-            href={studio.whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="ml-2 rounded-full bg-ink px-4 py-2 text-sm text-foam"
+          <Link
+            href="/services#contact"
+            className="ml-2 rounded-full bg-clay px-4 py-2 text-sm text-white transition hover:bg-clay-deep"
           >
             Start a project
-          </a>
+          </Link>
         </nav>
         <button
           type="button"
-          className="grid h-11 w-11 place-items-center rounded-full border border-line bg-foam lg:hidden"
+          className="inline-flex h-11 items-center gap-2 rounded-full border border-line bg-foam px-3 lg:hidden"
+          aria-label={open ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={open}
           aria-controls="mobile-menu"
           onClick={() => setOpenPath(open ? null : pathname)}
         >
-          <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
           <span className="relative block h-3.5 w-5" aria-hidden="true">
             <span className={`absolute left-0 h-px w-5 bg-ink transition ${open ? "top-1.5 rotate-45" : "top-0"}`} />
             <span className={`absolute top-1.5 left-0 h-px w-5 bg-ink ${open ? "opacity-0" : ""}`} />
             <span className={`absolute left-0 h-px w-5 bg-ink transition ${open ? "top-1.5 -rotate-45" : "top-3"}`} />
           </span>
+          <span className="text-sm font-medium">{open ? "Close" : "Menu"}</span>
         </button>
       </div>
       {open ? (
         <nav id="mobile-menu" className="menu-panel border-t border-line bg-foam px-4 py-4 lg:hidden" aria-label="Mobile">
           <ul className="grid gap-1">
             <li>
-              <Link href="/" className="block rounded-2xl px-3 py-3 text-lg">
+              <Link href="/" onClick={() => setOpenPath(null)} className="block rounded-2xl px-3 py-3 text-lg">
                 Home
               </Link>
             </li>
@@ -83,6 +82,7 @@ export function Navbar() {
                 <Link
                   href={item.href}
                   aria-current={isActive(pathname, item.href) ? "page" : undefined}
+                  onClick={() => setOpenPath(null)}
                   className="block rounded-2xl px-3 py-3 text-lg aria-[current=page]:bg-sand"
                 >
                   {item.label}
@@ -90,12 +90,13 @@ export function Navbar() {
               </li>
             ))}
           </ul>
-          <a
-            href={`tel:${studio.phoneTel}`}
-            className="mt-3 block rounded-2xl bg-ink px-4 py-3 text-center text-foam"
+          <Link
+            href="/services#contact"
+            onClick={() => setOpenPath(null)}
+            className="mt-3 block rounded-2xl bg-clay px-4 py-3 text-center text-white"
           >
-            Call {studio.phoneDisplay}
-          </a>
+            Start a project
+          </Link>
         </nav>
       ) : null}
     </header>

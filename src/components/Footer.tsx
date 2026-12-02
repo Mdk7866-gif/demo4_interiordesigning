@@ -31,9 +31,7 @@ export function Footer() {
         <div>
           <p className="eyebrow text-white/55">Studio</p>
           <p className="mt-4 text-sm text-white/75">{studio.addressNote}</p>
-          <a href={`tel:${studio.phoneTel}`} className="mt-2 block text-sm text-white">
-            {studio.phoneDisplay}
-          </a>
+          <p className="mt-2 text-sm text-white">{studio.phoneDisplay}</p>
           <a
             href={studio.mapUrl}
             target="_blank"

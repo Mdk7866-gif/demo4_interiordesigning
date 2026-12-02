@@ -1,25 +1,29 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { TestimonialGallery } from "@/components/TestimonialGallery";
+import { testimonials } from "@/data/testimonials";
 
 export const metadata: Metadata = {
   title: "Testimonials",
-  description: "A short holding page for Studio Kesar client notes. The full testimonial layout will be added later.",
+  description: "Client story stills from Studio Kesar. Select a card to preview the demo video message.",
 };
 
 export default function TestimonialPage() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 sm:py-24">
-      <p className="eyebrow">Client notes</p>
-      <h1 className="display mt-3 text-5xl leading-[0.92] sm:text-6xl">Testimonials will sit here.</h1>
-      <p className="mt-5 text-base leading-7 text-muted">
-        This page is intentionally light. Add the stories, names, and layout when you are ready — nothing else on the site depends on it.
-      </p>
-      <div className="mt-8 rounded-[1.4rem] border border-dashed border-line bg-foam p-5 text-sm leading-6 text-muted">
-        Sample line, not a published review: “The house feels easier on a normal evening than it did in the render.”
+    <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+      <p className="eyebrow">Client stories · {testimonials.length} stills</p>
+      <div className="mt-3 grid gap-5 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+        <h1 className="display text-5xl leading-[0.92] sm:text-7xl">A frame from every conversation.</h1>
+        <p className="max-w-xl text-base leading-7 text-muted">
+          A collection of project and client-story stills. Each card has a play button; in this demo, selecting one opens a note that the video itself is not available yet.
+        </p>
       </div>
-      <Link href="/project" className="mt-8 inline-flex rounded-full bg-ink px-5 py-3 text-sm text-foam">
-        Browse the projects instead
-      </Link>
+      <div className="mt-7 flex items-start gap-3 rounded-2xl border border-line bg-foam px-4 py-3 text-sm text-muted">
+        <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-clay text-xs text-white" aria-hidden="true">i</span>
+        <p>These images are visual placeholders for future testimonial videos. No video will play on this page.</p>
+      </div>
+      <section className="mt-8" aria-label="Client story video stills">
+        <TestimonialGallery />
+      </section>
     </div>
   );
 }

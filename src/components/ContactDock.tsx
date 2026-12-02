@@ -8,6 +8,7 @@ export function ContactDock() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with Studio Kesar on WhatsApp"
+        title="Chat on WhatsApp"
         className="dock-button bg-[#25d366] text-white"
       >
         <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true">
@@ -17,7 +18,7 @@ export function ContactDock() {
           />
         </svg>
       </a>
-      <a href={`tel:${studio.phoneTel}`} aria-label={`Call Studio Kesar at ${studio.phoneDisplay}`} className="dock-button bg-clay text-white">
+      <a href={`tel:${studio.phoneTel}`} aria-label={`Call Studio Kesar at ${studio.phoneDisplay}`} title={`Call ${studio.phoneDisplay}`} className="dock-button bg-clay text-white">
         <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true">
           <path
             fill="currentColor"

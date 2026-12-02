@@ -7,7 +7,7 @@ A presentation website for **Studio Kesar**, a fictional Ahmedabad interior stud
 - `/` — studio introduction, selected work, services, and process
 - `/project` — filterable project index
 - `/project/[slug]` — project story, facts, and image gallery
-- `/about` — company history, founder profile, and four team profiles
+- `/about` — founder profile, company history, and four compact team cards
 - `/services` — residential, commercial, institutional, hospitality, and exterior scopes
 - `/testimonial` — short holding page, ready for a later layout
 
@@ -18,7 +18,8 @@ A presentation website for **Studio Kesar**, a fictional Ahmedabad interior stud
 - Shared navbar, footer, and floating WhatsApp and call buttons. The default number is **8511274216**.
 - Project cards link to detail pages. The gallery opens a keyboard-accessible lightbox.
 - Social links and the map pin are labeled placeholders in `src/data/site.ts`. Replace them before a real launch.
-- About-page portraits and the studio image are local WebP assets in `public/images/about/`, reused from the companion demo project. Names and profiles are sample content.
+- Founder and team portraits are local WebP assets in `public/images/about/`, reused from the companion demo project.
+- `/testimonial` uses ten local story images with play-button overlays and an unavailable-demo-video dialog.
 
 ## Assets
 
@@ -32,7 +33,8 @@ Raster images are optimized WebP files under `public/`:
 - `public/institutional/` — 14 images
 - `public/hospitality/` — 12 images
 - `public/exterior-designer/` — 21 images
-- `public/images/about/` — founder, four team portraits, and a studio photograph
+- `public/images/about/` — founder and four team portraits
+- `public/images/testimonials/` — ten client-story stills for the testimonial demo
 
 Two institutional files, `institutional-04.webp` and `institutional-14.webp`, are too small to display well and are not used on the pages. Verify image usage rights before publishing.
 
@@ -43,7 +45,8 @@ Two institutional files, `institutional-04.webp` and `institutional-14.webp`, ar
 - `src/components/social_media_icon/` — Instagram, Facebook, and LinkedIn icons
 - `src/data/site.ts` — phone, WhatsApp message, navigation, and placeholder links
 - `src/data/projects.ts` — project copy and local image paths
-- `src/data/team.ts` — sample history and team profiles
+- `src/data/team.ts` — sample history, founder, and team profiles
+- `src/data/testimonials.ts` — testimonial story stills
 - `somecontextaboutnextjs.md` — standing website preferences
 
 ## Local development
