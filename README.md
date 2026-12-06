@@ -29,7 +29,7 @@ A presentation website for **Form & Living**, a fictional Ahmedabad interior des
 
 ## Assets
 
-Raster images are optimized WebP files under `public/`:
+Raster images are WebP files under `public/`. All 99 files were re-encoded to about 25% of their previous sizes (roughly 75% smaller), with dimensions preserved. The low quality settings may visibly reduce image quality. Originals were replaced and are not backed up in the repository. `next.config.ts` disables Next.js image optimization so assets are served directly and do not consume Vercel's image-optimization quota.
 
 - `public/residential/akhbarnagar/` — 7 images
 - `public/residential/maninagar/` — 6 images
