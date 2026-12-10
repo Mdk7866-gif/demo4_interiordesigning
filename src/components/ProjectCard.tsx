@@ -29,8 +29,7 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
         <span className="display text-[1.65rem] leading-[1.05] text-ink">{project.title}</span>
         <span className="text-sm leading-6 text-muted">{project.summary}</span>
         <span className="mt-auto flex items-center justify-between gap-3 pt-2 pr-14 text-sm lg:pr-0">
-          <span className="font-medium text-clay-deep">View project</span>
-          <span className="text-right">{project.location}</span>
+          <span className="font-medium text-clay-deep">View concept</span>
         </span>
       </span>
     </Link>

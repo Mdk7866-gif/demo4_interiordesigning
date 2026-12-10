@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { MediaImage } from "@/components/MediaImage";
 import { ProjectCard } from "@/components/ProjectCard";
-import { projects } from "@/data/projects";
+import { getProject, projects } from "@/data/projects";
 import { studio } from "@/data/site";
 
 const featured = ["akhbarnagar-residence", "palm-court", "indigo-workplace", "maninagar-courtyard-home", "learning-court", "house-fronts"];
@@ -15,6 +15,7 @@ const services = [
 
 export default function HomePage() {
   const hero = projects[0];
+  const terrace = getProject("palm-court")?.images[1];
   const selected = featured
     .map((slug) => projects.find((project) => project.slug === slug))
     .filter((project) => project !== undefined);
@@ -28,7 +29,7 @@ export default function HomePage() {
             Spaces with a quiet pulse.
           </h1>
           <p className="mt-5 max-w-md text-base leading-7 text-muted sm:text-lg">
-            Form & Living designs homes, workplaces, campuses, and hospitality rooms that feel composed on the first visit and easy after the hundredth.
+            Form & Living is a fictional interior design studio. Explore AI-visualized concepts for homes, workplaces, campuses, and hospitality spaces.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
             <Link href="/project" className="rounded-full bg-clay px-5 py-3 text-center text-sm text-white transition-colors hover:bg-clay-deep">
@@ -61,7 +62,7 @@ export default function HomePage() {
         <div className="marquee-track py-3">
           {Array.from({ length: 2 }).map((_, copy) => (
             <p key={copy} className="px-4 text-sm tracking-[0.18em] text-muted uppercase">
-              Akhbarnagar · Maninagar · Naranpura · South Bhopal · Workplaces · Campuses · Palm courts · House fronts ·
+              Window bays · Courtyard homes · Workplaces · Learning spaces · Garden terraces · House fronts ·
             </p>
           ))}
         </div>
@@ -70,7 +71,7 @@ export default function HomePage() {
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
         <div className="flex items-end justify-between gap-4">
           <div>
-            <p className="eyebrow">Selected work</p>
+            <p className="eyebrow">Selected concepts</p>
             <h2 className="display mt-2 text-4xl sm:text-5xl">Rooms, courts, and street edges.</h2>
           </div>
           <Link href="/project" className="hidden text-sm font-medium text-clay-deep sm:inline">
@@ -130,17 +131,12 @@ export default function HomePage() {
           </ol>
         </div>
         <div className="relative min-h-80 overflow-hidden rounded-[1.6rem] border border-line">
-          <MediaImage
-            src="/hospitality/hospitality-04.webp"
-            alt="Shaded timber pavilion opening onto a lawn"
-            fill
-            sizes="(min-width: 1024px) 40vw, 100vw"
-          />
+          {terrace && <MediaImage src={terrace.src} alt={terrace.alt} fill sizes="(min-width: 1024px) 40vw, 100vw" />}
           <div className="absolute right-4 bottom-4 left-4 rounded-2xl bg-foam/92 p-5">
-            <p className="display text-3xl leading-none">“Shade is the amenity.”</p>
-            <p className="mt-2 text-sm text-muted">From the Palm Court study. More notes will live on the testimonials page.</p>
-            <Link href="/testimonial" className="mt-3 inline-flex text-sm font-medium text-clay-deep">
-              Read the short note
+            <p className="display text-3xl leading-none">A terrace after dark.</p>
+            <p className="mt-2 text-sm text-muted">An evening view from the fictional Fern Court Dining concept.</p>
+            <Link href="/project/palm-court" className="mt-3 inline-flex text-sm font-medium text-clay-deep">
+              Explore the concept
             </Link>
           </div>
         </div>

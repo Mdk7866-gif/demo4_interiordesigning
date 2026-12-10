@@ -61,7 +61,7 @@ export function TestimonialGallery() {
           <article key={item.image} className="project-card group">
             <div className="relative aspect-square overflow-hidden bg-sand">
               <MediaImage
-                alt={`Client story still for ${item.name}`}
+                alt={item.alt}
                 src={item.image}
                 fill
                 sizes="(min-width: 1024px) 31vw, (min-width: 640px) 48vw, 100vw"
@@ -72,7 +72,7 @@ export function TestimonialGallery() {
               </span>
               <button
                 type="button"
-                aria-label={`Preview demo video message for ${item.name}`}
+                aria-label={`Open demo testimonial preview: ${item.name}`}
                 className="absolute inset-0 flex flex-col items-center justify-center text-white"
                 onClick={(event) => {
                   lastTriggerRef.current = event.currentTarget;
@@ -85,13 +85,13 @@ export function TestimonialGallery() {
                   </svg>
                 </span>
                 <span className="mt-3 rounded-full bg-ink/35 px-3 py-1 text-xs tracking-[0.12em] uppercase backdrop-blur-sm">
-                  Video still · demo
+                  AI-generated still · demo
                 </span>
               </button>
             </div>
             <div className="border-t border-line p-4">
               <h2 className="display text-2xl leading-tight">{item.name}</h2>
-              <p className="mt-1 text-xs text-muted">Client story · select to preview</p>
+              <p className="mt-1 text-xs text-muted">Fictional story · select to preview</p>
             </div>
           </article>
         ))}
@@ -116,7 +116,7 @@ export function TestimonialGallery() {
             <button
               ref={closeButtonRef}
               type="button"
-              aria-label="Close video message"
+              aria-label="Close demo preview"
               onClick={closeDialog}
               className="absolute top-4 right-4 grid h-10 w-10 place-items-center rounded-full border border-line bg-foam text-2xl leading-none"
             >
@@ -132,10 +132,7 @@ export function TestimonialGallery() {
               Video not available
             </h2>
             <p id="testimonial-dialog-description" className="mt-3 text-base leading-7 text-muted">
-              This is a demo website, so the testimonial video for {activeStory.name} is not available to play yet.
-            </p>
-            <p className="mt-5 border-t border-line pt-4 text-sm text-muted">
-              The image is a story still. The video can be added when the real testimonial is ready.
+              This is a fictional testimonial example. The image was generated with AI and does not depict a real client or represent an endorsement. No video is attached.
             </p>
           </section>
         </div>

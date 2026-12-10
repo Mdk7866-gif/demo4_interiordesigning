@@ -4,7 +4,7 @@ import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Projects",
-  description: "Homes, workplaces, campuses, hospitality studies, and exterior design by Form & Living.",
+  description: "Fictional design concepts for homes, workplaces, education, hospitality, and exteriors, with AI-generated visuals.",
 };
 
 export default function ProjectsPage() {
@@ -14,7 +14,7 @@ export default function ProjectsPage() {
       <div className="mt-3 grid gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
         <h1 className="display text-5xl leading-[0.9] sm:text-7xl">All the work, kept apart.</h1>
         <p className="max-w-md text-base leading-7 text-muted">
-          Studies from Ahmedabad and nearby. Filter by the kind of brief, then open a project for the rooms, the materials, and the full set of images.
+          Explore fictional design concepts, not completed commissions. Filter by category and open any project for its material palette and AI-generated visuals.
         </p>
       </div>
       <p className="mt-6 text-sm text-muted">{projects.length} projects · residential to exterior</p>

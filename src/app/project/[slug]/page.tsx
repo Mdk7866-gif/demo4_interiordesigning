@@ -27,9 +27,6 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   const { previous, next } = getAdjacentProjects(slug);
   const related = projectsInCategory(project.category).filter((item) => item.slug !== slug).slice(0, 2);
   const facts = [
-    ["Location", project.location],
-    ["Year", project.year],
-    ["Area", project.area],
     ["Scope", project.scope],
     ["Materials", project.materials],
   ];
@@ -45,7 +42,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       </nav>
       <div className="mt-6 grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
         <div>
-          <p className="eyebrow">{project.categoryLabel}</p>
+          <p className="eyebrow">{project.categoryLabel} · Fictional concept</p>
           <h1 className="display mt-3 text-5xl leading-[0.9] sm:text-7xl">{project.title}</h1>
         </div>
         <p className="max-w-md text-base leading-7 text-muted lg:justify-self-end">{project.summary}</p>
@@ -76,9 +73,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       <section className="mt-12" aria-labelledby="gallery-heading">
         <div className="mb-5 flex items-end justify-between gap-4">
           <h2 id="gallery-heading" className="display text-4xl">
-            The rooms
+            Concept visuals
           </h2>
-          <p className="text-sm text-muted">{project.images.length} images</p>
+          <p className="text-sm text-muted">{project.images.length} AI-generated images</p>
         </div>
         <Gallery images={project.images} title={project.title} />
       </section>

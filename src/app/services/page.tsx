@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MediaImage } from "@/components/MediaImage";
+import { getProject } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -12,8 +13,7 @@ const services = [
     number: "01",
     title: "Residential interiors",
     href: "/project#residential",
-    image: "/residential/akhbarnagar/akhbarnagar-05.webp",
-    alt: "Kitchen with a long white island and warm under-cabinet light",
+    image: getProject("naranpura-apartment")?.images[0],
     text: "Apartments and houses, from the first furniture plan to the last handle. The work covers living rooms, kitchens, bedrooms, and the storage that keeps them usable.",
     includes: ["Measured survey and plan", "Joinery and material board", "Site reviews through handover"],
   },
@@ -21,8 +21,7 @@ const services = [
     number: "02",
     title: "Commercial interiors",
     href: "/project#commercial",
-    image: "/commercial/office-1.webp",
-    alt: "Meeting lounge with a pale sofa, round table, and artwork",
+    image: getProject("indigo-workplace")?.images[0],
     text: "Offices, retail frontages, and mixed-use studies. The aim is a room that still works on a busy Thursday, not only in the opening photograph.",
     includes: ["Workplace planning", "Reception and meeting rooms", "Shopfront and public-edge studies"],
   },
@@ -30,8 +29,7 @@ const services = [
     number: "03",
     title: "Institutional spaces",
     href: "/project#institutional",
-    image: "/institutional/institutional-01.webp",
-    alt: "Shaded campus courtyard with people walking between brick buildings",
+    image: getProject("learning-court")?.images[0],
     text: "Courtyards, classrooms, libraries, and student rooms. Furniture is chosen for the way it will be moved, and colour is used where it can be repainted.",
     includes: ["Learning and campus interiors", "Libraries and lecture rooms", "Student housing rooms"],
   },
@@ -39,8 +37,7 @@ const services = [
     number: "04",
     title: "Hospitality",
     href: "/project#hospitality",
-    image: "/hospitality/hospitality-11.webp",
-    alt: "Timber day pavilion with lounge chairs beside a pool",
+    image: getProject("pool-pavilion")?.images[0],
     text: "Arrival, shade, pool decks, and the rooms guests sit in before dinner. Outdoor space is designed with the interiors, not after them.",
     includes: ["Guest pavilions", "Landscape and deck studies", "Dining and evening courts"],
   },
@@ -48,8 +45,7 @@ const services = [
     number: "05",
     title: "Exterior design",
     href: "/project#exterior",
-    image: "/exterior-designer/exterior-c-6.webp",
-    alt: "Long commercial colonnade with a lit interior behind the columns",
+    image: getProject("civic-facades")?.images[0],
     text: "House fronts and commercial elevations, checked for sun, signage, and how the ground floor meets the street.",
     includes: ["Residential elevations", "Commercial facades", "Night-time review of the front"],
   },
@@ -71,7 +67,7 @@ export default function ServicesPage() {
             className="grid overflow-hidden rounded-[1.6rem] border border-line bg-foam lg:grid-cols-2"
           >
             <div className={`relative min-h-72 h-full ${index % 2 === 1 ? "lg:order-2" : ""}`}>
-              <MediaImage src={service.image} alt={service.alt} fill sizes="(min-width: 1024px) 50vw, 100vw" />
+              {service.image && <MediaImage src={service.image.src} alt={service.image.alt} fill sizes="(min-width: 1024px) 50vw, 100vw" />}
             </div>
             <div className="flex flex-col p-6 sm:p-8">
               <p className="text-sm text-muted">{service.number}</p>
