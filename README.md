@@ -19,7 +19,7 @@ A presentation website for **Form & Living**, a fictional Ahmedabad interior des
 
 ## Site behaviour
 
-- Shared navbar, footer, and floating WhatsApp and call buttons. The default number is **8511274216**.
+- Shared navbar, footer, and fixed contact icons using the mehendi demo’s layout. `FloatingContact.tsx` places [Interior Design magazine on Instagram](https://www.instagram.com/interiordesignmag) at bottom left and WhatsApp and Call at bottom right. The default number is **8511274216**.
 - The homepage hero is the generated Window Bay House living room. Home and Services reuse images from the portfolio rather than keeping duplicate assets.
 - Project cards link to detail pages. The gallery opens a keyboard-accessible lightbox.
 - Social links and the map pin are labeled placeholders in `src/data/site.ts`. Replace them before a real launch.
